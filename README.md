@@ -1,6 +1,8 @@
 ## BORO and the IDEAS Foundation · Independent study guide
 
-[Open teaching example in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#ideas-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/ideas/) · [Publisher resource](https://ideasgroup.org/)
+[Teaching example in WebVOWL](https://webvowl.thompsonaxiomata.com/#ideas-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/ideas/) · [Publisher resource](https://ideasgroup.org/)
+
+The original IDEAS archive uses Sparx Enterprise Architect models. No verified redistributable OWL release.
 
 Compare a piece of equipment across two service periods. Explore how the IDEAS model draws on BORO to describe change over time.
 
