@@ -14,7 +14,7 @@ flowchart LR
 
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
-This personal fork follows [Telicent-io/ideasgroup.org](https://github.com/Telicent-io/ideasgroup.org) at [`81ef64505a`](https://github.com/Telicent-io/ideasgroup.org/commit/81ef64505a8909f8057fb4ae98dc4588bcf1b9fb). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+This Thompson Axiomata fork follows [Telicent-io/ideasgroup.org](https://github.com/Telicent-io/ideasgroup.org) at [`81ef64505a`](https://github.com/Telicent-io/ideasgroup.org/commit/81ef64505a8909f8057fb4ae98dc4588bcf1b9fb). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
 
 ---
 
